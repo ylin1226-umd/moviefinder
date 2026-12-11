@@ -1,22 +1,202 @@
 [
-    { "id": 1,  "title": "The Shawshank Redemption", "year": 1994, "genre": "Drama",     "rating": 4.7, "runtime": 142, "director": "Frank Darabont",    "description": "A banker wrongly sent to prison builds a quiet friendship and never stops planning his way out." },
-    { "id": 2,  "title": "The Godfather",            "year": 1972, "genre": "Crime",     "rating": 4.8, "runtime": 175, "director": "Francis Ford Coppola", "description": "An aging crime boss hands his empire to the reluctant son who never wanted it." },
-    { "id": 3,  "title": "Spirited Away",            "year": 2001, "genre": "Animation", "rating": 4.6, "runtime": 125, "director": "Hayao Miyazaki",    "description": "A girl stumbles into a world of spirits and must work in a bathhouse to free her parents." },
-    { "id": 4,  "title": "Parasite",                 "year": 2019, "genre": "Thriller",  "rating": 4.6, "runtime": 132, "director": "Bong Joon-ho",      "description": "A struggling family slowly worms its way into the lives of a wealthy household." },
-    { "id": 5,  "title": "Mad Max: Fury Road",       "year": 2015, "genre": "Action",    "rating": 4.3, "runtime": 120, "director": "George Miller",     "description": "A desert chase across a wasteland where the road itself is the whole story." },
-    { "id": 6,  "title": "Superbad",                 "year": 2007, "genre": "Comedy",    "rating": 4.0, "runtime": 113, "director": "Greg Mottola",      "description": "Two best friends chase one wild night of parties before graduating high school." },
-    { "id": 7,  "title": "The Grand Budapest Hotel", "year": 2014, "genre": "Comedy",    "rating": 4.2, "runtime": 99,  "director": "Wes Anderson",      "description": "A devoted hotel concierge and his young lobby boy get tangled in a stolen-painting caper." },
-    { "id": 8,  "title": "Inception",                "year": 2010, "genre": "Sci-Fi",    "rating": 4.4, "runtime": 148, "director": "Christopher Nolan", "description": "A thief who steals secrets from dreams is offered one last job: planting an idea." },
-    { "id": 9,  "title": "Get Out",                  "year": 2017, "genre": "Horror",    "rating": 4.3, "runtime": 104, "director": "Jordan Peele",      "description": "A weekend visit to his girlfriend's family turns unsettling in ways he cannot explain." },
-    { "id": 10, "title": "Pride & Prejudice",        "year": 2005, "genre": "Romance",   "rating": 4.1, "runtime": 129, "director": "Joe Wright",        "description": "Sharp wit, wounded pride, and a slow-burn romance in the English countryside." },
-    { "id": 11, "title": "La La Land",               "year": 2016, "genre": "Romance",   "rating": 4.0, "runtime": 128, "director": "Damien Chazelle",   "description": "A jazz pianist and an aspiring actress chase their dreams and test their love in Los Angeles." },
-    { "id": 12, "title": "Coco",                     "year": 2017, "genre": "Animation", "rating": 4.4, "runtime": 105, "director": "Lee Unkrich",       "description": "A boy who loves music crosses into the Land of the Dead to uncover his family's secrets." },
-    { "id": 13, "title": "Whiplash",                 "year": 2014, "genre": "Drama",     "rating": 4.5, "runtime": 106, "director": "Damien Chazelle",   "description": "A young drummer is pushed to his limits by a terrifying conservatory teacher." },
-    { "id": 14, "title": "Knives Out",               "year": 2019, "genre": "Mystery",   "rating": 4.2, "runtime": 130, "director": "Rian Johnson",      "description": "A detective untangles a wealthy family's secrets after their patriarch dies mysteriously." },
-    { "id": 15, "title": "Arrival",                  "year": 2016, "genre": "Sci-Fi",    "rating": 4.2, "runtime": 116, "director": "Denis Villeneuve",  "description": "A linguist races to decode an alien language before the world panics." },
-    { "id": 16, "title": "The Dark Knight",          "year": 2008, "genre": "Action",    "rating": 4.6, "runtime": 152, "director": "Christopher Nolan", "description": "Gotham's hero faces a chaotic villain who wants to prove that order is only a thin mask." },
-    { "id": 17, "title": "Lady Bird",                "year": 2017, "genre": "Comedy",    "rating": 4.0, "runtime": 94,  "director": "Greta Gerwig",      "description": "A teenager in Sacramento fights with her mother and dreams of escaping to college." },
-    { "id": 18, "title": "Hereditary",               "year": 2018, "genre": "Horror",    "rating": 3.9, "runtime": 127, "director": "Ari Aster",         "description": "After a family loss, strange events suggest something far worse is inheriting the household." },
-    { "id": 19, "title": "Princess Mononoke",        "year": 1997, "genre": "Animation", "rating": 4.4, "runtime": 134, "director": "Hayao Miyazaki",    "description": "A young prince is caught between a forest's gods and the humans who are cutting it down." },
-    { "id": 20, "title": "Little Women",             "year": 2019, "genre": "Drama",     "rating": 4.2, "runtime": 135, "director": "Greta Gerwig",      "description": "Four sisters grow up, quarrel, and chase very different futures after the Civil War." }
+  {
+    "id": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 4.7,
+    "runtime": 142,
+    "director": "Frank Darabont",
+    "description": "A banker wrongly sent to prison builds a quiet friendship and never stops planning his way out."
+  },
+  {
+    "id": 2,
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": "Crime",
+    "rating": 4.8,
+    "runtime": 175,
+    "director": "Francis Ford Coppola",
+    "description": "An aging crime boss hands his empire to the reluctant son who never wanted it."
+  },
+  {
+    "id": 3,
+    "title": "Spirited Away",
+    "year": 2001,
+    "genre": "Animation",
+    "rating": 4.6,
+    "runtime": 125,
+    "director": "Hayao Miyazaki",
+    "description": "A girl stumbles into a world of spirits and must work in a bathhouse to free her parents."
+  },
+  {
+    "id": 4,
+    "title": "Parasite",
+    "year": 2019,
+    "genre": "Thriller",
+    "rating": 4.6,
+    "runtime": 132,
+    "director": "Bong Joon-ho",
+    "description": "A struggling family slowly worms its way into the lives of a wealthy household."
+  },
+  {
+    "id": 5,
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genre": "Action",
+    "rating": 4.3,
+    "runtime": 120,
+    "director": "George Miller",
+    "description": "A desert chase across a wasteland where the road itself is the whole story."
+  },
+  {
+    "id": 6,
+    "title": "Superbad",
+    "year": 2007,
+    "genre": "Comedy",
+    "rating": 4.0,
+    "runtime": 113,
+    "director": "Greg Mottola",
+    "description": "Two best friends chase one wild night of parties before graduating high school."
+  },
+  {
+    "id": 7,
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genre": "Comedy",
+    "rating": 4.2,
+    "runtime": 99,
+    "director": "Wes Anderson",
+    "description": "A devoted hotel concierge and his young lobby boy get tangled in a stolen-painting caper."
+  },
+  {
+    "id": 8,
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "rating": 4.4,
+    "runtime": 148,
+    "director": "Christopher Nolan",
+    "description": "A thief who steals secrets from dreams is offered one last job: planting an idea."
+  },
+  {
+    "id": 9,
+    "title": "Get Out",
+    "year": 2017,
+    "genre": "Horror",
+    "rating": 4.3,
+    "runtime": 104,
+    "director": "Jordan Peele",
+    "description": "A weekend visit to his girlfriend's family turns unsettling in ways he cannot explain."
+  },
+  {
+    "id": 10,
+    "title": "Pride & Prejudice",
+    "year": 2005,
+    "genre": "Romance",
+    "rating": 4.1,
+    "runtime": 129,
+    "director": "Joe Wright",
+    "description": "Sharp wit, wounded pride, and a slow-burn romance in the English countryside."
+  },
+  {
+    "id": 11,
+    "title": "La La Land",
+    "year": 2016,
+    "genre": "Romance",
+    "rating": 4.0,
+    "runtime": 128,
+    "director": "Damien Chazelle",
+    "description": "A jazz pianist and an aspiring actress chase their dreams and test their love in Los Angeles."
+  },
+  {
+    "id": 12,
+    "title": "Coco",
+    "year": 2017,
+    "genre": "Animation",
+    "rating": 4.4,
+    "runtime": 105,
+    "director": "Lee Unkrich",
+    "description": "A boy who loves music crosses into the Land of the Dead to uncover his family's secrets."
+  },
+  {
+    "id": 13,
+    "title": "Whiplash",
+    "year": 2014,
+    "genre": "Drama",
+    "rating": 4.5,
+    "runtime": 106,
+    "director": "Damien Chazelle",
+    "description": "A young drummer is pushed to his limits by a terrifying conservatory teacher."
+  },
+  {
+    "id": 14,
+    "title": "Knives Out",
+    "year": 2019,
+    "genre": "Mystery",
+    "rating": 4.2,
+    "runtime": 130,
+    "director": "Rian Johnson",
+    "description": "A detective untangles a wealthy family's secrets after their patriarch dies mysteriously."
+  },
+  {
+    "id": 15,
+    "title": "Arrival",
+    "year": 2016,
+    "genre": "Sci-Fi",
+    "rating": 4.2,
+    "runtime": 116,
+    "director": "Denis Villeneuve",
+    "description": "A linguist races to decode an alien language before the world panics."
+  },
+  {
+    "id": 16,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "rating": 4.6,
+    "runtime": 152,
+    "director": "Christopher Nolan",
+    "description": "Gotham's hero faces a chaotic villain who wants to prove that order is only a thin mask."
+  },
+  {
+    "id": 17,
+    "title": "Lady Bird",
+    "year": 2017,
+    "genre": "Comedy",
+    "rating": 4.0,
+    "runtime": 94,
+    "director": "Greta Gerwig",
+    "description": "A teenager in Sacramento fights with her mother and dreams of escaping to college."
+  },
+  {
+    "id": 18,
+    "title": "Hereditary",
+    "year": 2018,
+    "genre": "Horror",
+    "rating": 3.9,
+    "runtime": 127,
+    "director": "Ari Aster",
+    "description": "After a family loss, strange events suggest something far worse is inheriting the household."
+  },
+  {
+    "id": 19,
+    "title": "Princess Mononoke",
+    "year": 1997,
+    "genre": "Animation",
+    "rating": 4.4,
+    "runtime": 134,
+    "director": "Hayao Miyazaki",
+    "description": "A young prince is caught between a forest's gods and the humans who are cutting it down."
+  },
+  {
+    "id": 20,
+    "title": "Little Women",
+    "year": 2019,
+    "genre": "Drama",
+    "rating": 4.2,
+    "runtime": 135,
+    "director": "Greta Gerwig",
+    "description": "Four sisters grow up, quarrel, and chase very different futures after the Civil War."
+  }
 ]
