@@ -1,75 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Movie Finder - Insights</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css" />
 
     <!-- Step 1 of the library pattern: include Chart.js via CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
-</head>
-<body>
+  </head>
+  <body>
     <header class="site-header">
-        <div class="container">
-            <h1 class="site-title">🎬 Movie Finder</h1>
-            <nav class="site-nav">
-                <a href="../index.html">Browse</a>
-                <a href="insights.html" class="current" aria-current="page">Insights</a>
-                <a href="about.html">About</a>
-            </nav>
-        </div>
+      <div class="container">
+        <h1 class="site-title">🎬 Movie Finder</h1>
+        <nav class="site-nav">
+          <a href="../index.html">Browse</a>
+          <a href="insights.html" class="current" aria-current="page"
+            >Insights</a
+          >
+          <a href="about.html">About</a>
+        </nav>
+      </div>
     </header>
 
     <main class="container">
+      <div class="page-intro">
+        <h2>Insights</h2>
+        <p>What patterns are hiding in the collection?</p>
+      </div>
 
-        <div class="page-intro">
-            <h2>Insights</h2>
-            <p>What patterns are hiding in the collection?</p>
+      <div id="loading-status" class="status-display loading" role="status">
+        <p class="status-message">Loading movies...</p>
+        <button id="retry-button" class="btn btn-outline hidden">
+          Try again
+        </button>
+      </div>
+
+      <section id="insights-content" class="hidden">
+        <div class="stat-row">
+          <div class="stat-card">
+            <p class="stat-number" id="stat-total">0</p>
+            <p class="stat-label">Movies</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-number" id="stat-average">0</p>
+            <p class="stat-label">Average rating</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-number" id="stat-top">-</p>
+            <p class="stat-label">Highest rated</p>
+          </div>
         </div>
 
-        <div id="loading-status" class="status-display loading" role="status">
-            <p class="status-message">Loading movies...</p>
-            <button id="retry-button" class="btn btn-outline hidden">Try again</button>
+        <div class="chart-card">
+          <h3>Movies per genre</h3>
+          <div class="chart-wrap">
+            <canvas
+              id="genre-chart"
+              role="img"
+              aria-label="Bar chart of movies per genre"
+            ></canvas>
+          </div>
         </div>
 
-        <section id="insights-content" class="hidden">
+        <div class="chart-card">
+          <h3>Rating of every movie</h3>
+          <div class="chart-wrap">
+            <canvas
+              id="rating-chart"
+              role="img"
+              aria-label="Bar chart of ratings for every movie"
+            ></canvas>
+          </div>
+        </div>
 
-            <div class="stat-row">
-                <div class="stat-card">
-                    <p class="stat-number" id="stat-total">0</p>
-                    <p class="stat-label">Movies</p>
-                </div>
-                <div class="stat-card">
-                    <p class="stat-number" id="stat-average">0</p>
-                    <p class="stat-label">Average rating</p>
-                </div>
-                <div class="stat-card">
-                    <p class="stat-number" id="stat-top">-</p>
-                    <p class="stat-label">Highest rated</p>
-                </div>
-            </div>
-
-            <div class="chart-card">
-                <h3>Movies per genre</h3>
-                <div class="chart-wrap"><canvas id="genre-chart" role="img" aria-label="Bar chart of movies per genre"></canvas></div>
-            </div>
-
-            <div class="chart-card">
-                <h3>Rating of every movie</h3>
-                <div class="chart-wrap"><canvas id="rating-chart" role="img" aria-label="Bar chart of ratings for every movie"></canvas></div>
-            </div>
-
-            <p id="chart-error" class="status-display error hidden" role="alert">
-                Charts could not load, but the numbers above are still correct.
-            </p>
-        </section>
+        <p id="chart-error" class="status-display error hidden" role="alert">
+          Charts could not load, but the numbers above are still correct.
+        </p>
+      </section>
     </main>
 
     <footer class="site-footer">
-        Sample data for a class project. Ratings are out of 5.
+      Sample data for a class project. Ratings are out of 5.
     </footer>
 
     <script type="module" src="../js/insights.js"></script>
-</body>
+  </body>
 </html>
