@@ -4,9 +4,9 @@
 // ============================================
 
 export const updateStatus = (state, message) => {
-    const statusBox = document.querySelector('#loading-status');
+  const statusBox = document.querySelector("#loading-status");
 
-    statusBox.classList.remove('loading', 'success', 'error');
-    statusBox.classList.add(state);
-    statusBox.querySelector('.status-message').textContent = message;
+  statusBox.classList.remove("loading", "success", "error");
+  statusBox.classList.add(state);
+  statusBox.querySelector(".status-message").textContent = message;
 };
