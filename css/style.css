@@ -413,7 +413,7 @@ select:focus-visible,
   position: relative;
   height: 22rem;
 }
-
+.chart-wrap-tall { height: 32rem; }
 /* ---------- about page ---------- */
 .prose {
   background: var(--color-card);
