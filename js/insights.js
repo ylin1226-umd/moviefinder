@@ -163,6 +163,7 @@ const drawCharts = () => {
             max: 5,
             title: { display: true, text: "Rating (out of 5)" },
           },
+          y: { ticks: { autoSkip: false } },
         },
       },
     });
